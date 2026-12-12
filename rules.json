@@ -1,0 +1,8 @@
+{
+  "formats": {
+    "date": "yyyy-MM-dd",
+    "time": "HH:mm",
+    "datetime": "yyyy-MM-dd HH:mm"
+  },
+  "resultLimit": 8
+}
